@@ -21,7 +21,7 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "Punchline": "Grab, slap, hold hands and leash characters - with your own hands, synced with your pairs (18+)",
-    "AcceptsFeedback": true,
+    "AcceptsFeedback": false,
     "RepoUrl": "",
     "TestingAssemblyVersion": "0.1.811",
     "IsTestingExclusive": false,
@@ -29,6 +29,34 @@
     "DownloadLinkTesting": "https://github.com/Femlala-Designs/Dalamud_Plugins/releases/download/Latest/CWF7.zip",
     "DownloadLinkUpdate": "https://github.com/Femlala-Designs/Dalamud_Plugins/releases/download/Latest/CWF7.zip",
     "LastUpdate": 1796817390,
+    "DownloadCount": 67
+  }
+    {
+    "Author": "Femlala Designs",
+    "Name": "pphehe",
+    "InternalName": "pphehe",
+    "AssemblyVersion": "0.0.6.7",
+    "Description": "Poker.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "card games",
+      "multiplayer",
+      "fun"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Poker",
+    "AcceptsFeedback": false,
+    "RepoUrl": "",
+    "TestingAssemblyVersion": "0.0.6.7",
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/Femlala-Designs/Dalamud_Plugins/releases/download/latest/pphehe.zip",
+    "DownloadLinkTesting": "https://github.com/Femlala-Designs/Dalamud_Plugins/releases/download/latest/pphehe.zip",
+    "DownloadLinkUpdate": "https://github.com/Femlala-Designs/Dalamud_Plugins/releases/download/latest/pphehe.zip",
+    "LastUpdate": "",
     "DownloadCount": 67
   }
 ]
